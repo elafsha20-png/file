@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>ملف الإنجاز | ريم المشعل</title>
+<meta name="claude:search" content="Interactive Arabic teacher achievement portfolio for a middle-school teacher. Visitors browse sections such as vision and mission, CV, education policy goals, courses, curriculum plan, schedules, worksheets, tests and professional growth. Purple and cream design with cards, tabs and accordions; similar to a digital teaching portfolio.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf6ef;--card:#fff;--ink:#2a1a38;--mut:#6d6279;--pur:#3b2150;--pur2:#7a4fa3;--lav:#efe6fa;--pink:#fbdde3;--grn:#dff0e4;--line:#e8dfd2;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17111d;--card:#241a2f;--ink:#f1e9f7;--mut:#a99bb7;--pur:#5b3688;--pur2:#c4a2ec;--lav:#33264a;--pink:#4a2a35;--grn:#22392c;--line:#38294a}}
+:root[data-theme="dark"]{--bg:#17111d;--card:#241a2f;--ink:#f1e9f7;--mut:#a99bb7;--pur:#5b3688;--pur2:#c4a2ec;--lav:#33264a;--pink:#4a2a35;--grn:#22392c;--line:#38294a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,Tahoma,Arial,sans-serif;line-height:1.8}
+#bar{position:fixed;top:0;right:0;height:3px;background:var(--pur2);width:0;z-index:30}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center;padding:8px 14px}
+.logo{width:34px;height:34px;border-radius:10px;background:var(--pur);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
+nav{display:flex;gap:6px;overflow-x:auto;flex:1;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+nav a{white-space:nowrap;font-size:13px;text-decoration:none;color:var(--ink);padding:3px 11px;border-radius:99px;background:var(--lav)}
+nav a.on{background:var(--pur);color:#fff}
+button{font-family:inherit;cursor:pointer;border:0}
+.tg{background:var(--lav);color:var(--ink);border-radius:99px;width:34px;height:34px;flex:none}
+main{max-width:900px;margin:0 auto;padding:16px}
+.hero{background:var(--pur);color:#fff;border-radius:20px;padding:34px 24px;text-align:center}
+.hero h1{margin:6px 0;font-size:clamp(30px,7vw,48px);font-weight:800}.hero p{margin:2px;opacity:.85}
+.chip{display:inline-block;background:rgba(255,255,255,.15);padding:1px 12px;border-radius:99px;font-size:12px}
+.toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:18px 0}
+.grp{border-radius:14px;padding:12px}.grp h3{margin:0 0 6px;font-size:15px}
+.grp a{display:block;color:var(--ink);text-decoration:none;font-size:14px;padding:3px 0}.grp a:hover{text-decoration:underline}
+section{margin:26px 0;opacity:0;transform:translateY(14px);transition:.5s}section.in{opacity:1;transform:none}
+.sh{background:var(--pur);color:#fff;border-radius:16px;padding:16px 18px;display:flex;gap:14px;align-items:center}
+.num{background:rgba(255,255,255,.18);border-radius:10px;min-width:42px;height:42px;display:grid;place-items:center;font-weight:800}
+.sh h2{margin:0;font-size:22px}.sh small{opacity:.8}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:12px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.two .card{margin-top:12px}
+.g{background:var(--grn)}.p{background:var(--pink)}.l{background:var(--lav)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.kv div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.kv b{display:block;font-size:12px;color:var(--mut);font-weight:600}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.tabs button{background:var(--lav);color:var(--ink);padding:5px 14px;border-radius:99px;font-size:14px}
+.tabs button.on{background:var(--pur);color:#fff}
+.pane{display:none}.pane.on{display:block}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px;margin-top:8px}
+summary{cursor:pointer;font-weight:600}
+.ph{border:2px dashed var(--line);border-radius:12px;padding:26px;text-align:center;color:var(--mut);background:var(--bg)}
+.btn{display:inline-block;background:var(--pur);color:#fff;text-decoration:none;padding:6px 16px;border-radius:99px;font-size:14px;margin-top:8px}
+ul.c{padding:0 18px;margin:6px 0}
+.wk{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center}
+.wk div{background:var(--lav);border-radius:10px;padding:10px 2px;font-size:13px;cursor:pointer;border:2px solid transparent}
+.wk div.on{border-color:var(--pur2)}
+footer{background:var(--lav);text-align:center;padding:18px;border-radius:14px;margin:30px 0;font-size:14px}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header><div class="logo">ر</div><nav id="nav"></nav><button class="tg" id="tg" aria-label="الوضع الداكن">◐</button></header>
+<main>
+<div class="hero"><span class="chip">ملف الإنجاز المهني</span><h1>ملف الإنجاز</h1><p>المعلمة / ريم المشعل</p><p>المتوسطة 8 لتحفيظ القرآن الكريم</p></div>
+<div class="toc">
+<div class="grp l"><h3>التعريف والانتماء المهني</h3><a href="#s1">01 الرؤية والرسالة</a><a href="#s2">02 السيرة الذاتية</a><a href="#s3">03 أهداف سياسة التعليم</a><a href="#s4">04 الدورات وخطابات الشكر</a></div>
+<div class="grp g"><h3>التخطيط والمنهج</h3><a href="#s5">05 توزيع المنهج</a><a href="#s6">06 الجدول الأسبوعي</a><a href="#s7">07 أوراق العمل والأنشطة</a><a href="#s8">08 الخطط الأسبوعية</a></div>
+<div class="grp p"><h3>التقويم والنمو المهني</h3><a href="#s9">09 الاختبارات</a><a href="#s10">10 تحليل النتائج</a><a href="#s11">11 حقيبة النمو المهني</a></div>
+</div>
+
+<section id="s1" data-t="الرؤية والرسالة"><div class="sh"><div class="num">01</div><div><h2>الرؤية والرسالة</h2><small>رؤية تنبع من الإبداع والتميز في صناعة الجيل</small></div></div>
+<div class="two"><div class="card l"><h3>رؤيتي</h3><p>أن أكون معلمة ملهمة تسهم في إعداد جيل واعٍ مبدع، قادر على التفاعل والمشاركة الفاعلة في بناء المجتمع.</p></div>
+<div class="card g"><h3>رسالتي</h3><p>تقديم تعليم نوعي قائم على القيم والمهارات الحديثة، وتنمية شخصية الطالبات علميًا وسلوكيًا في بيئة محفزة وداعمة للتفكير الناقد والإبداع.</p></div></div></section>
+
+<section id="s2" data-t="السيرة الذاتية"><div class="sh"><div class="num">02</div><div><h2>السيرة الذاتية</h2><small>المؤهلات والخبرات والمهام المهنية</small></div></div>
+<div class="card"><h3>ريم عبدالعزيز سليمان المشعل</h3><p style="color:var(--mut);margin:0 0 10px">معلمة محارس · خبرة مهنية في التدريس</p>
+<div class="kv"><div><b>المدرسة</b>المتوسطة 8 لتحفيظ القرآن</div><div><b>المؤهل</b>بكالوريوس في التربية والدراسات القرآنية</div><div><b>تاريخ المباشرة</b>١٤٣١هـ</div><div><b>المرحلة</b>متوسط</div></div>
+<p style="font-size:13px;color:var(--mut);margin-bottom:0">يمكنك تعديل هذه البيانات من وسم القسم في الملف.</p></div></section>
+
+<section id="s3" data-t="أهداف سياسة التعليم"><div class="sh"><div class="num">03</div><div><h2>أهداف سياسة التعليم بالمملكة</h2><small>مرتكزات القيم والمهارات والمعارف</small></div></div>
+<div id="goals"></div></section>
+
+<section id="s4" data-t="الدورات والشكر"><div class="sh"><div class="num">04</div><div><h2>الدورات التدريبية وخطابات الشكر</h2><small>البرامج التدريبية وشهادات التقدير</small></div></div>
+<div class="card"><div class="tabs" data-tabs><button class="on">الدورات التدريبية</button><button>خطابات الشكر</button></div>
+<div class="pane on"><ul class="c"><li>برنامج مدرسة الفقه المعياري التعليمية</li><li>برنامج تصميم الموافق التعليمية</li><li>برنامج المحافظة المهنية</li><li>برنامج الهيئة الصحية التكاملية</li></ul></div>
+<div class="pane"><div class="card p" style="margin:0">شكر على الانضباط ودعم الغياب، تقديم ربيع الآخر ١٤٤٨هـ.</div></div></div></section>
+
+<section id="s5" data-t="توزيع المنهج"><div class="sh"><div class="num">05</div><div><h2>توزيع المنهج</h2><small>خطة الفصل الدراسي لتوزيع المقرر الدراسي</small></div></div>
+<div class="card"><h3>المهارات الرقمية</h3><div class="ph">مكان صورة توزيع المنهج<br>(أضيفي الصورة من ملف Canva)</div></div></section>
+
+<section id="s6" data-t="الجدول الأسبوعي"><div class="sh"><div class="num">06</div><div><h2>الجدول الأسبوعي</h2><small>الجدول المخصص لمتابعة الحصص</small></div></div>
+<div class="card"><p style="margin-top:0">اختاري اليوم لعرض ملاحظاته:</p><div class="wk" id="wk"></div><p id="wkt" class="card l"></p></div></section>
+
+<section id="s7" data-t="أوراق العمل"><div class="sh"><div class="num">07</div><div><h2>أوراق العمل والأنشطة</h2><small>أوراق العمل المرفقة لدعم التعلم</small></div></div>
+<div class="card g"><h3>مراجعة الباب الأول (الأعداد النسبية)</h3><p>إعداد / ريم المشعل</p><a class="btn" href="https://www.canva.com/design/DAHcq9yUDN8/nwmusenBx1vLT6GBxgIilw/view" target="_blank" rel="noopener">فتح أوراق العمل في Canva</a></div></section>
+
+<section id="s8" data-t="الخطط الأسبوعية"><div class="sh"><div class="num">08</div><div><h2>الخطط الأسبوعية</h2><small>خطط تعلم الصف الثالث المتوسط</small></div></div>
+<div class="card g"><h3>خطة التعلم الأسبوعية</h3><p>تقرير الخطة الرقمية والتواصل مع الطالبات وأولياء الأمور، الصف الثالث متوسط.</p><a class="btn" href="https://www.canva.com/design/DAHcq9yUDN8/nwmusenBx1vLT6GBxgIilw/view" target="_blank" rel="noopener">فتح الخطة في المصدر</a></div></section>
+
+<section id="s9" data-t="الاختبارات"><div class="sh"><div class="num">09</div><div><h2>الاختبارات</h2><small>نماذج الاختبارات المرفقة بالملف</small></div></div>
+<div class="card"><h3>نموذج الاختبار 01</h3><div class="ph">مكان صورة نموذج الاختبار</div></div></section>
+
+<section id="s10" data-t="تحليل النتائج"><div class="sh"><div class="num">10</div><div><h2>تحليل نتائج الاختبارات</h2><small>الشواهد المرفقة لقسم تحليل نتائج الاختبارات</small></div></div>
+<div class="card"><h3>شواهد تحليل النتائج</h3><div class="ph">مكان الرسوم البيانية وجداول التحليل</div></div></section>
+
+<section id="s11" data-t="النمو المهني"><div class="sh"><div class="num">11</div><div><h2>حقيبة النمو المهني</h2><small>حقيبة النمو المهني ومتابعة التحصيل الدراسي</small></div></div>
+<div class="two"><div class="card p"><h3>حقيبة النمو المهني</h3><p>المعلمة / ريم المشعل</p></div><div class="card g"><h3>متابعة التحصيل الدراسي</h3><p>المعلمة / ريم المشعل</p></div></div>
+<a class="btn" href="#s1">العودة إلى المحتويات ↑</a></section>
+<footer><b>ملف الإنجاز المهني · ريم المشعل</b><br>المتوسطة 8 لتحفيظ القرآن الكريم</footer>
+</main>
+<script>
+const secs=[...document.querySelectorAll('section')],nav=document.getElementById('nav');
+secs.forEach((s,i)=>{const a=document.createElement('a');a.href='#'+s.id;a.textContent=String(i+1).padStart(2,'0')+' '+s.dataset.t;nav.appendChild(a)});
+const links=[...nav.children];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');const i=secs.indexOf(e.target);links.forEach((l,j)=>l.classList.toggle('on',i===j));links[i].scrollIntoView({inline:'center',block:'nearest'})}}),{rootMargin:'-30% 0px -50% 0px'});
+secs.forEach(s=>io.observe(s));
+addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+document.querySelectorAll('[data-tabs]').forEach(t=>{const bs=[...t.children],ps=[...t.parentNode.querySelectorAll(':scope>.pane')];bs.forEach((b,i)=>b.onclick=()=>{bs.forEach((x,j)=>{x.classList.toggle('on',i===j);ps[j].classList.toggle('on',i===j)})})});
+const goals=['توظيف الطالبة بالمعرفة العلمية اللازمة لحياة مثل حياتها الإبداعية','إكساب الطالبات المهارات الأساسية','تنمية الاتجاهات الإيجابية نحو التفكير الناقد والتعاوني','الاستعداد في تكوين الموارد الحضارية وتوظيفها','تنمية القدرة على المشاركة والإبداع والابتكار','تنمية الميل نحو الدراسة العلمية والمعرفية المستمرة','توجيه ميول الطالبة نحو الطموح المعرفي المستقبلي'];
+document.getElementById('goals').innerHTML=goals.map((g,i)=>`<details><summary>${String(i+1).padStart(2,'0')} · ${g.split(' ').slice(0,4).join(' ')}…</summary><p>${g}</p></details>`).join('');
+const days=[['الأحد','حصة مراجعة وأنشطة صفية.'],['الاثنين','شرح درس جديد وتطبيقات.'],['الثلاثاء','أوراق عمل وتقويم تكويني.'],['الأربعاء','نشاط جماعي ومتابعة الواجبات.'],['الخميس','مراجعة أسبوعية واختبار قصير.']];
+const wk=document.getElementById('wk'),wkt=document.getElementById('wkt');
+function pick(i){[...wk.children].forEach((d,j)=>d.classList.toggle('on',i===j));wkt.textContent=days[i][0]+': '+days[i][1]}
+days.forEach((d,i)=>{const e=document.createElement('div');e.textContent=d[0];e.onclick=()=>pick(i);wk.appendChild(e)});pick(0);
+document.getElementById('tg').onclick=()=>{const r=document.documentElement,d=matchMedia('(prefers-color-scheme: dark)').matches;const cur=r.dataset.theme||(d?'dark':'light');r.dataset.theme=cur==='dark'?'light':'dark'};
+</script>
+</body>
+</html>
